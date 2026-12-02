@@ -13,5 +13,11 @@ public class Main {
         // my details
         System.out.println("Name: Jayde Dacombe");
         System.out.println("Student ID: 5151780");
+
+        // little countdown so theres a loop in it
+        for (int i = 3; i > 0; i--) {
+            System.out.println(i + "...");
+        }
+        System.out.println("done!");
     }
 }
