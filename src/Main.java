@@ -9,5 +9,9 @@ public class Main {
     public static void main(String[] args) {
         System.out.println("Hello from BIT504 A2 Task 9");
         System.out.println("This project is for practicing git and github");
+
+        // my details
+        System.out.println("Name: Jayde Dacombe");
+        System.out.println("Student ID: 5151780");
     }
 }
